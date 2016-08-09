@@ -10,7 +10,7 @@ This information describes how to obtain source code, build, install, and use th
 Provides an object-centric API for application development to implement custom applications using a well-defined object model and set of programmatic APIs. The object model is defined using the YANG modeling language, and the APIs support Python and C/C++ programming languages. See [Application Programming for SONiC](https://github.com/amybuck/SONiC-NAS/wiki/Application-Programming-for-SONiC) for more information.
 
 ##Hardware Virtualization
-The SONiC NAS Host-Adapter software supports hardware virtualization (or simulation). Software simulation of basic hardware functionality is also provided ("white board"), and the higher layer software functionality can be developed and tested on generic PC/server hardware. See [SONiC Hardware Virtualization](https://github.com/amybuck/SONiC-NAS/wiki/SONiC-Hardware-Virtualization) for more information.
+The SONiC NAS Host-Adapter software supports hardware virtualization (or simulation). Software simulation of basic hardware functionality is also provided ("white board"), and the higher layer software functionality can be developed and tested on generic PC/server hardware. See [SONiC Hardware Virtualization](https://github.com/sonic-nas-manifest/wiki/SONiC-Hardware-Virtualization) for more information.
 
 ##Repository
 The repository structure is organized around the main architecture components:
